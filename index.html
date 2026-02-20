@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Points | Oyun Portalı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-flex">
+            <h1 class="logo" onclick="gameApp.showHome()" style="cursor:pointer">GAME<span>POINTS</span></h1>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Oyunlarda ara..." onkeyup="gameApp.search()">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="formSection" class="form-section">
+            <h2>🎮 Yeni Puanlama Yap</h2>
+            <div class="form-grid">
+                <input type="text" id="gameName" placeholder="Oyunun Adı">
+                <input type="text" id="userName" placeholder="Kullanıcı Adın">
+                <select id="gameRating">
+                    <option value="10">⭐ 10 - Şaheser</option>
+                    <option value="9">⭐ 9 - Harika</option>
+                    <option value="8">⭐ 8 - Çok İyi</option>
+                    <option value="7">⭐ 7 - İyi</option>
+                    <option value="6">⭐ 6 - Tatmin Edici</option>
+                    <option value="5">⭐ 5 - Ortalama</option>
+                    <option value="4">⭐ 4 - Zayıf</option>
+                    <option value="3">⭐ 3 - Kötü</option>
+                    <option value="2">⭐ 2 - Çok Kötü</option>
+                    <option value="1">⭐ 1 - Rezalet</option>
+                </select>
+                <textarea id="gameComment" placeholder="Oyun hakkındaki yorumun..." rows="2"></textarea>
+                <button onclick="gameApp.addReview()" class="btn-main">Gönder</button>
+            </div>
+        </section>
+
+        <section id="contentArea">
+            <h2 id="contentTitle">🔥 Popüler Oyunlar</h2>
+            <div id="mainDisplay" class="grid-system">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
